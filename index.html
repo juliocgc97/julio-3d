@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2f4a8a">
+<title>Julio, diseño 3D</title>
+<meta name="description" content="Lámparas, regalos y piezas para negocios, diseñadas a medida. Gíralas, enciéndelas y cámbiales el color.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julio, diseño 3D">
+<meta property="og:description" content="Lámparas, regalos y piezas para negocios, a medida. Gíralas y enciéndelas desde el móvil.">
+<meta property="og:url" content="https://juliocgc97.github.io/julio-3d/">
+<meta property="og:image" content="https://juliocgc97.github.io/julio-3d/imagenes/castillo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <section class="escena" id="escena" aria-label="Diseños en 3D">
+    <p class="firma">Julio, diseño 3D</p>
+    <a class="escribe" href="https://wa.me/34614750523?text=Hola%20Julio%2C%20he%20visto%20tu%20web" target="_blank" rel="noopener">WhatsApp</a>
+    <h1 class="nombre" id="nombre" aria-live="polite">Gota</h1>
+    <img class="respaldo" id="respaldo" alt="" hidden>
+    <canvas id="lienzo" aria-label="Pieza en 3D. Arrastra para girarla."></canvas>
+    <p class="pista" id="pista" hidden>Gírala con el dedo</p>
+    <div class="mandos">
+      <p class="frase" id="frase"></p>
+      <label class="rotulo" id="rotulo" hidden><span>Escribe tu negocio</span><input id="negocio" type="text" maxlength="18" autocomplete="off" enterkeyhint="done" placeholder="Café Olmo"></label>
+      <div class="toques"><button type="button" class="luz" id="luz" aria-pressed="false">Encender</button><button type="button" class="luz tamano" id="tamano" aria-pressed="false">Tamaño</button><div class="tonos" id="tonos" role="group" aria-label="Color"></div></div>
+      <nav class="bobinas" id="bobinas" aria-label="Elegir diseño"></nav>
+    </div>
+  </section>
+  <section class="ficha" aria-label="Detalles del diseño">
+    <h2 id="titulo"></h2>
+    <dl id="datos"></dl>
+    <p class="aviso" id="aviso"></p>
+    <a class="pedir" id="pedir" href="https://wa.me/34614750523" target="_blank" rel="noopener">Pídemelo por WhatsApp</a>
+  </section>
+  <section class="pasos">
+    <h2>¿Tienes otra idea?</h2>
+    <ol id="pasos"></ol>
+  </section>
+  <section class="webs">
+    <h2>También hago páginas como esta</h2>
+    <p>Para que tu negocio o tu producto se pueda tocar, girar y probar desde el móvil.</p>
+    <a class="pedir" href="https://wa.me/34614750523?text=Hola%20Julio%2C%20quiero%20una%20web%20para%20mi%20negocio" target="_blank" rel="noopener">Quiero una para mi negocio</a>
+  </section>
+</main>
+<noscript><p>Para ver las piezas en 3D hace falta activar JavaScript.</p></noscript>
+</body>
+</html>
